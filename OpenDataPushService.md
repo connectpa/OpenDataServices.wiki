@@ -1,6 +1,6 @@
 The service to push OpenData datasets and the real data. 
 ## Execution
-To build the project and its test it is enough to run, from `OpenDataPushService` dierectory:
+To build the project and its test it is enough to run, from `OpenDataPushService` directory:
 ```
 $ mvn clean install
 ```
